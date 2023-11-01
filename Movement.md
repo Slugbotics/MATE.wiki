@@ -1,8 +1,11 @@
 # Movement Documentation
 
 # Tools Installation
+
 - recommended to install version 2.0 and later
+
 [Arduino IDE Download](https://support.arduino.cc/hc/en-us/articles/360019833020-Download-and-install-Arduino-IDE)
+
 Specifications:
 ________________________________________
 Compatible on:
