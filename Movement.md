@@ -1,6 +1,6 @@
-# Movement
+# Movement Documentation
 
-#Tools Installation
+# Tools Installation
 - recommended to install version 2.0 and later
 [Arduino IDE Download](https://support.arduino.cc/hc/en-us/articles/360019833020-Download-and-install-Arduino-IDE)
 Specifications:
@@ -13,7 +13,7 @@ ________________________________________
 Current Project Version: 2.1.1
 ________________________________________
 
-#Programming with Arduino
+# Programming with Arduino
 - Learn how to interface with the Arduino
 
 [Language Reference](https://www.arduino.cc/reference/en/)
