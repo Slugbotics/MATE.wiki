@@ -1,6 +1,10 @@
 # Integration
 Welcome to the MATE-integration Wiki! Resources, interesting readings, cool videos, projects, and much more will be posted here! 
 
+# Electrical-System Resource Flow Chart:
+This chart will help you visualize and understand the electrical system better.
+###[Flow Chart](https://drive.google.com/file/d/1lKKNB9OUAP0VqamQ0PN46VGnBS1u3xZ2/view?usp=sharing)
+
 # Onshape
 Onshape is a CAD(computer-aided design) cloud-based program where we will build our 3-d models! Because it is in the cloud, you don't need a crazy powerful computer to run it and you can access it from anywhere as long as you have wifi.
 
