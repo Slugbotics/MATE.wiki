@@ -1,1 +1,9 @@
 # Arm Team
+We're focused on designing and perfecting/redesigning the arm/claw for the ROV
+## Meeting Notes:
+**3 Nov. 2023**
+* Discussed overall design decisions and remodeling for previous pneumatic design
+* Changing the square stabilizing mount into a "rotated, elevating hashtag" mount
+* Changing finger structure for a more stable Rubber Band holding mechanism.
+* Overall redesign for finger connections to the mount.
+* assigned tasks accordingly
