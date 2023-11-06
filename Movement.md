@@ -4,7 +4,7 @@
 
 [Meeting Notes Doc](https://docs.google.com/document/d/1OMWl6Remf-vdIwKYc6y-TLVumHUNttZo2R6FDlj11YE/edit?usp=sharing)
 
-#Slugworks Certification
+# Slugworks Certification
 
 Required to use BE facilities
 
