@@ -1,4 +1,4 @@
-# Movement Documentation
+Movement Documentation
 
 # Meeting Summaries:
 
