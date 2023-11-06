@@ -62,4 +62,4 @@ Robotics and Mechanical Design:
 
 # Design Specifications (V1)
 
-![LAYOUT 6](https://imgur.com/a/GLBULwA)
+[LAYOUT 6](https://imgur.com/a/GLBULwA)
