@@ -1,5 +1,15 @@
 # Movement Documentation
 
+# Meeting Summaries:
+
+[Meeting Notes Doc](https://docs.google.com/document/d/1OMWl6Remf-vdIwKYc6y-TLVumHUNttZo2R6FDlj11YE/edit?usp=sharing)
+
+#Slugworks Certification
+
+Required to use BE facilities
+
+[Canvas Registration](https://slugworks.engineering.ucsc.edu/certification/)
+
 # Tools Installation
 
 Recommended to install version 2.0 and later
@@ -49,3 +59,7 @@ Robotics and Mechanical Design:
 [PWM](https://docs.arduino.cc/learn/microcontrollers/analog-output)
 
 [Analog vs Digital ](https://www.digikey.com/en/maker/projects/learn-to-use-the-arduinos-analog-io/d3215f289c714847a6576a73717cd161#:~:text=An%20analog%20signal%20can%20take,voltage%20into%20a%20digital%20value.)
+
+# Design Specifications (V1)
+
+![LAYOUT 6](https://imgur.com/a/GLBULwA)
