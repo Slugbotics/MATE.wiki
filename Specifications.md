@@ -20,4 +20,6 @@ Write count and placement of lights here.
 
 # Claw
 ## Power
+Write how claw will be powered here.
 ## Location
+Write mounting location of claw here.
