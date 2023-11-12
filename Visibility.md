@@ -1,4 +1,21 @@
 # Visibility Documentation
+Separated Camera and light module
+Number of modules: 3 Wide Angle, 2 Narrow Angle
+## Lights
+System wattage: 150W
+MP-5050-250R-40-70
+Vf = 5.95V
+5 per module
+
+Module Specs:
+Wattage: 30W
+Voltage: 30V
+Continuous Current: 1A
+## Cameras
+Voltage: 5V
+Continuous Current: 500ma
+## Action
+IP68
 
 # Visibility Resources
 ## Electronics
