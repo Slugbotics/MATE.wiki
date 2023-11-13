@@ -2,6 +2,7 @@ Movement Design Documentation:
 - Design ROV thruster layout
 - Program ESC 
 - Format controller input to thruster movement
+- Design thruster guards
 
 # Meeting Summaries:
 
