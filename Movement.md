@@ -4,6 +4,8 @@ Movement Design Documentation:
 - Format controller input to thruster movement
 - Design thruster guards
 
+[MATE Competition Manual 2023](https://20693798.fs1.hubspotusercontent-na1.net/hubfs/20693798/2023/2023_EXPLORER_Manual_FINAL_1_17_2023_withcover.pdf)
+
 # Meeting Summaries:
 
 [Meeting Notes Doc](https://docs.google.com/document/d/1OMWl6Remf-vdIwKYc6y-TLVumHUNttZo2R6FDlj11YE/edit?usp=sharing)
@@ -67,3 +69,22 @@ Robotics and Mechanical Design:
 # Design Specifications (V1)
 
 [LAYOUT 6](https://imgur.com/a/GLBULwA)
+
+# ONSHAPE
+
+[OnShape](https://github.com/Slugbotics/MATE-2023/wiki/Visibility#onshape)
+
+[UCSC Sign Up](https://www.onshape.com/en/education/sign-up) 
+
+[Introduction to sketches](https://learn.onshape.com/courses/fundamentals-sketching) 
+
+[Part Studios](https://learn.onshape.com/courses/fundamentals-part-design-using-part-studios) 
+
+[Multi Part Design](https://learn.onshape.com/courses/fundamentals-multi-part-part-studios) 
+
+[Assemblies](https://learn.onshape.com/courses/fundamentals-onshape-assemblies) 
+
+[Drawings](https://learn.onshape.com/courses/fundamentals-detailed-drawings)
+
+[Follow Along](https://github.com/Slugbotics/MATE-2023/wiki/Visibility#follow-along)
+[Intro to part design](https://learn.onshape.com/courses/introduction-to-part-design)
