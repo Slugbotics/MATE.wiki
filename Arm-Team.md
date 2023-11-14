@@ -7,3 +7,6 @@ We're focused on designing and perfecting the arm/claw for the ROV.
 * Changing finger structure for a more stable Rubber Band holding mechanism.
 * Overall redesign for finger connections to the mount.
 * assigned tasks accordingly
+
+
+# Links:
