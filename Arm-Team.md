@@ -9,6 +9,8 @@ We're focused on designing and perfecting the arm/claw for the ROV.
 * assigned tasks accordingly
 
 
-# Links:
+# Resources:
+* Retaining Ring Size Chart: https://www.engineersedge.com/hardware/metric-snap-retaining-rings.html
+
+#Parts:
 * External Retaining Ring: https://www.mcmaster.com/90967A109/
-* Retaining Ring Size Chart: https://www.engineersedge.com/hardware/metric-snap-retaining-rings.htm
