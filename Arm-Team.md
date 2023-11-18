@@ -10,7 +10,8 @@ We're focused on designing and perfecting the arm/claw for the ROV.
 
 
 # Links:
-* External Retaining Ring: https://www.mcmaster.com/products/retaining-rings/system-of-measurement~metric/retaining-ring-type~external/retaining-ring-style~standard/material~400-series-stainless-steel/
-https://www.mcmaster.com/90967A110/
-90967A110
+* External Retaining Ring: 
+- https://www.mcmaster.com/products/retaining-rings/system-of-measurement~metric/retaining-ring-type~external/retaining-ring-style~standard/material~400-series-stainless-steel/
+- https://www.mcmaster.com/90967A109/
+- 90967A109
 * Retaining Ring Size Chart: https://www.engineersedge.com/hardware/metric-snap-retaining-rings.htm
