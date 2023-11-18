@@ -15,3 +15,4 @@ We're focused on designing and perfecting the arm/claw for the ROV.
 # Parts:
 * External Retaining Ring: https://www.mcmaster.com/90967A109/
 * Rubber Band: https://www.mcmaster.com/12205T83/
+* Hex Nut for Top Center Piece: https://www.mcmaster.com/92673A122/
