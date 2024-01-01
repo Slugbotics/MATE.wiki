@@ -31,6 +31,8 @@ IP68
 [Designing PCBs](https://www.mclpcb.com/pcb-led-industry/)
 [What are LEDs](https://en.wikipedia.org/wiki/Light-emitting_diode)
 [Nice LEDs to puruse](https://www.cree-led.com/products/leds/chips/)
+### BOM (Bill Of Materials)
+[A brief introduction to the EDA process + BOM] (https://docs.google.com/document/d/1ywSpSjJOg-8UBrlSGqeMEVAXfzxBcafWWmR4dt40gd8/edit?usp=sharing)
 ## Cameras
 ### General
 [Wiki](https://en.wikipedia.org/wiki/Digital_camera)
